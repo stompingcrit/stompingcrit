@@ -24,7 +24,7 @@
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@stompingcritter-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/stompingcritter)
+[![Telegram](https://img.shields.io/badge/Telegram-@stompingcritter-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/buzzl1ghter)
 [![Discord](https://img.shields.io/badge/Discord-stompingcrit-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/stompingcrit)
 
 </div>
