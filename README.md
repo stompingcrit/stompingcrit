@@ -6,6 +6,15 @@
 
 <div align="center">
 
+---
+
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=stompingcrit&theme=radical&hide_border=true&locale=ru" alt="GitHub Streak" />
+
+</div>
 
 <div align="center">
 
